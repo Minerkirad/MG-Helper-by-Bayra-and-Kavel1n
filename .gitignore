@@ -44,3 +44,12 @@ release/stage/
 /version.json
 /MG-Helper.bat
 /CHANGELOG.md
+/secrets/
+
+# Рабочий каталог движка Miami (оригиналы архивов, прогоны). Живёт в
+# %LOCALAPPDATA%\MG_Helper\miami-sync-data, но при ручном запуске движка без
+# MG_MIAMI_SYNC_DATA создаётся рядом с ps1 - в репозиторий попадать не должен.
+miami-sync/Data/
+
+# Внутренние снимки исходников (backups/ui-*) - не для публикации
+/backups/
