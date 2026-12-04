@@ -43,7 +43,6 @@ release/stage/
 *.ps1
 /version.json
 /MG-Helper.bat
-/CHANGELOG.md
 /secrets/
 
 # Рабочий каталог движка Miami (оригиналы архивов, прогоны). Живёт в
